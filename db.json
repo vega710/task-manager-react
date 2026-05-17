@@ -1,0 +1,40 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "titre": "Rédaction mémoire de recherche",
+      "description": "Rédiger le chapitre théorique du mémoire de fin d’études",
+      "statut": "En cours"
+    },
+    {
+      "id": "2",
+      "titre": "Implémentation du modèle IA",
+      "description": "Développer et entraîner un modèle de machine learning Decision Tree pour la classification",
+      "statut": "Terminé"
+    },
+    {
+      "id": "3",
+      "titre": "Revue de littérature",
+      "description": "Analyser et synthétiser les articles scientifiques liés au sujet de recherche",
+      "statut": "Terminé"
+    },
+    {
+      "id": "4",
+      "titre": "Préparation de la soutenance",
+      "description": "Créer le diaporama et préparer la présentation orale du mémoire",
+      "statut": "À faire"
+    },
+    {
+      "id": "6",
+      "titre": "Validation des résultats",
+      "description": "Tester et valider les performances du modèle avec des métriques adaptées",
+      "statut": "À faire"
+    },
+    {
+      "titre": "Préparer Pour Le Contrôle Dev Web ",
+      "description": "réviser le cours React + React Native",
+      "statut": "À faire",
+      "id": "Uu9gbVQ"
+    }
+  ]
+}

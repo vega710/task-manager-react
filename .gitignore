@@ -1,0 +1,12 @@
+# Dépendances npm
+node_modules/
+
+# Build de production (généré par "npm run build")
+dist/
+
+# Cache Vite
+.vite/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+/* Directives Tailwind CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Style global du body */
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #f0f4f8;
+}
